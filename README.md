@@ -1,5 +1,5 @@
         
-![BotFlow Logo](Logo.jpg)
+![BotFlow Logo](Logo.jpeg)
 
 # BotFlow 
 
