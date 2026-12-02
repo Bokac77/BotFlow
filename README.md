@@ -14,3 +14,5 @@ Require Node JS, DiscordJS
 ## Syntax
 
 Coming Soon
+
+### This is a open-source project anyone can fork it :)
