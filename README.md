@@ -39,5 +39,6 @@ botflow/
 ├── .env                  # Environment variables (DISCORD_TOKEN)
 ├── .gitignore            # Git ignore rules
 └── package.json          # Project metadata and build/run scripts
+```
 
 ### This is a open-source project anyone can fork it :)
