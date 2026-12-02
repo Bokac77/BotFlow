@@ -8,6 +8,7 @@ BotFlow is a discord bot maker language with easy, simple and beginners-friendly
 ## Setup 
 Works with Discord js only
 Require Node JS, DiscordJS
+Change from "env" file to ".env"
 
 `npm install discord.js`
 
