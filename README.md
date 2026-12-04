@@ -9,7 +9,7 @@ A lightweight, human-readable Domain-Specific Language (DSL) that transpiles int
 
 ## Setup 
 Works with Discord js only
-Require Node JS, DiscordJS \n
+Require Node JS, DiscordJS 
 
 `npm install discord.js`
 
