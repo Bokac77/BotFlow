@@ -1,9 +1,9 @@
         
 ![BotFlow Logo](Logo.jpeg)
 
-# BotFlow 
+# BotFlow (`.bfl`)
 
-BotFlow is a discord bot maker language with easy, simple and beginners-friendly syntax.
+A lightweight, human-readable Domain-Specific Language (DSL) that transpiles into **discord.js (v14+)** — designed to let you build Discord bots quickly with clean, minimal syntax.
 
 ## Remark: Change from "env" file to ".env"
 
@@ -12,10 +12,6 @@ Works with Discord js only
 Require Node JS, DiscordJS \n
 
 `npm install discord.js`
-
-# BotFlow (`.bfl`)
-
-A lightweight, human-readable Domain-Specific Language (DSL) that transpiles into **discord.js (v14+)** — designed to let you build Discord bots quickly with clean, minimal syntax.
 
 ---
 
